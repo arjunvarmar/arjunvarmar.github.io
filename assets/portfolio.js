@@ -31,7 +31,7 @@ document.addEventListener('click', event => {
   const link = event.target.closest('a');
   if (!link || root.lang !== 'fr') return;
   const url = new URL(link.href);
-  if (url.origin === location.origin && /^\/(projects|cv|publications|\d{4})(\/|$)/.test(url.pathname)) {
+  if (url.origin === location.origin && /^\/(projects|publications|\d{4})(\/|$)/.test(url.pathname)) {
     event.preventDefault();
     location.assign(translatedPage(url));
   }

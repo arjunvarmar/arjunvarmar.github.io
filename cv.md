@@ -1,4 +1,4 @@
 ---
 layout: cv
-title: "A brief CV"
+title: "Curriculum vitae"
 ---

@@ -1,90 +1,41 @@
 ---
 layout: default
 ---
-
-{{ content }}
-
-<div class="row g-5 mb-5">
-  <div>
-    <h3 class="fw-bold border-bottom pb-3 mb-5">CV</h3>
-    <div class="row g-5 mb-5">
-      <div class="col-md-2">
-        <h5>Education</h5>
-      </div>
-      <div class="col-md-10">
-        {% for section in site.data.cv.education %}
-          <p class="fw-bold">{{ section.title }}</p>
-          <p>{{ section.description }}</p>
-          <p>{{ section.topic}}</p>
-        {% endfor %}
-      </div>
-    </div>
-<!---->
-    <div class="row g-5 mb-5">
-      <div class="col-md-2">
-        <h5>Industrial Experience</h5>
-      </div>
-      <div class="col-md-10">
-        {% for section in site.data.cv.industrial-experience %}
-          <p class="fw-bold">{{ section.title }}, {{ section.description }}</p>
-	  <h6> Responsibilities: </h6>
-	  {% for responsibilities in section.responsibilities %}
-	  <li>{{ responsibilities }}</li>
-	  <p> </p>
-	  {% endfor %}
-        {% endfor %}
-      </div>
-    </div>
-<!---->
-    <div class="row g-5 mb-5">
-      <div class="col-md-2">
-        <h5> Programming and softwares </h5>
-      </div>
-      <div class="col-md-10">
-        {% for section in site.data.cv.programming %}
-          <p> <b>{{ section.title }}</b>: {{ section.description }}</p>
-        {% endfor %}
-      </div>
-    </div>
-<!---->
-    <div class="row g-5 mb-5">
-      <div class="col-md-2">
-        <h5>Teaching assistanceships</h5>
-      </div>
-      <div class="col-md-10">
-        {% for section in site.data.cv.academic-experience %}
-          <p class="fw-bold">{{ section.title }}</p>
-          <p>{{ section.description }}</p>
-        {% endfor %}
-      </div>
-    </div>
-<!---->
-    <div class="row g-5 mb-5">
-      <div class="col-md-2">
-        <h5>Languages </h5>
-      </div>
-      <div class="col-md-10">
-        {% for section in site.data.cv.languages %}
-          <p> <b>{{ section.title }}</b>: {{ section.description }}</p>
-        {% endfor %}
-      </div>
-    </div>
-<!---->
-    <div class="row g-5 mb-5">
-       <div class="col-md-2">
-         <h5> Contact </h5>
-       </div>
-       <div class="col-md-10">
-        {% for section in site.data.cv.contact %}
-          <p> <b>{{ section.title }}</b>: {{ section.description }}</p>
-        {% endfor %}
-       </div>
-     </div>
-   </div>
- <!----> 
-   <div class="row g-5 mb-5">
-      <div class="col-md-10">
-        <h7>For a pdf version of my resume, please drop an email at my above email address!</h7>
-   </div>
-  <div>
-</div>
+<div class="vita">
+<p class="kicker">Curriculum vitae</p><h1>Arjun Varma R.</h1>
+<p class="lead"><span data-fr="Métallurgiste et chercheur en science des matériaux numériques">Computational metallurgist and materials scientist</span></p>
+<p>Institut Jean Lamour · Université de Lorraine · Nancy, France</p>
+<p><a href="#resume"><span data-fr="Demander un CV">Request a résumé</span> ↓</a> · <a href="https://www.linkedin.com/in/arjun-varma-r-a5037888/">LinkedIn ↗</a></p>
+<section><h2><span data-fr="Expérience professionnelle">Professional experience</span></h2>
+<div class="update"><time><span data-fr="Actuel">Current</span></time><div><h3><span data-fr="Chercheur postdoctoral au CNRS">CNRS postdoctoral researcher</span></h3><p>Institut Jean Lamour · Nancy</p><p><span data-fr="Modélisation de la précipitation discontinue par champ de phase « sharp » au sein du groupe Microstructures et Contraintes.">Sharp phase-field modelling of discontinuous precipitation in the Microstructure and Stresses group.</span></p></div></div>
+<div class="update"><time></time><div><h3>Postdoc · University of Waterloo</h3><p>Feugmo Research Group · Waterloo, Canada</p><p><span data-fr="Étude de modèles de champ de phase cristallin pour décrire les interactions entre défauts dans les alliages concentrés complexes.">Investigated phase-field crystal models for defect interactions in complex concentrated alloys.</span></p></div></div>
+<div class="update"><time>01/2016–10/2016</time><div><h3><span data-fr="Responsable adjoint de la production et du contrôle qualité">Assistant Manager, Production and Quality Control</span></h3><p>Balmer Lawrie &amp; Co. · Navi Mumbai</p><p><span data-fr="Planification de la production d’emballages industriels, coordination des approvisionnements et des audits, suivi de la qualité et du rendement dans SAP.">Planned industrial packaging production, coordinated material supply and audits, and tracked process quality and yield in SAP.</span></p></div></div>
+<div class="update"><time>06/2014–01/2016</time><div><h3><span data-fr="Responsable junior en ingénierie">Junior Manager, Engineering</span></h3><p>Steel Authority of India · Rourkela Steel Plant</p><p><span data-fr="Responsable de la maintenance en poste au laminoir à chaud, de l’affectation des équipes, du suivi des équipements et des pièces de rechange.">Led shift maintenance at the hot rolling mill, assigning crews, monitoring equipment and managing spare parts.</span></p></div></div></section>
+<section><h2><span data-fr="Formation">Education</span></h2>
+<div class="update"><time>2017–2024</time><div><h3><span data-fr="Doctorat en génie métallurgique et science des matériaux">PhD in Metallurgical Engineering and Materials Science</span></h3><p>Indian Institute of Technology Bombay</p><p><span data-fr="Thèse — Effet des dislocations sur la séparation de phases et le mûrissement : étude par champ de phase">Thesis — Effect of dislocations on phase separation and coarsening: a phase-field study</span></p><p><span data-fr="Développement d’un solveur couplant l’évolution des dislocations et des phases et intégrant des surfaces γ issues de calculs atomistiques. Étude des transformations de phase assistées par les dislocations et collaboration à des simulations atomistiques.">Developed a solver coupling dislocation and phase evolution with γ-surfaces from atomistic calculations. Studied dislocation-assisted phase transformations and collaborated on atomistic simulations.</span></p></div></div>
+<div class="update"><time>2019–2020</time><div><h3><span data-fr="Mobilité doctorale · six mois">Doctoral exchange · six months</span></h3><p>Université Grenoble Alpes · SIMaP, Grenoble</p><p><span data-fr="Développement d’un module de transfert de glissement pour le simulateur de dynamique des dislocations NUMODIS.">Developed a slip transfer module for the NUMODIS dislocation dynamics simulator.</span></p></div></div>
+<div class="update"><time>2012–2014</time><div><h3><span data-fr="Master en science et génie des matériaux">M.Tech in Materials Science and Engineering</span></h3><p>National Institute of Technology Tiruchirappalli · CGPA 9.91</p><p><span data-fr="Mémoire — Étude de l’effet de l’oxydation par micro-arcs sur la morphologie de surface et la résistance à la corrosion des alliages de magnésium ZM21 destinés aux implants biomédicaux.">Thesis — Investigation of the effect of micro-arc oxidation on surface morphology and corrosion resistance of ZM21 magnesium alloys for bio-implant application.</span></p></div></div>
+<div class="update"><time>2007–2011</time><div><h3><span data-fr="Bachelor en génie mécanique">B.Tech in Mechanical Engineering</span></h3><p>TKM College of Engineering · Quilon · CGPA 8.27</p><p><span data-fr="Mémoire — Conception et analyse assistées par ordinateur d’un amortisseur à fluide magnétorhéologique.">Thesis — Computer-aided design and analysis of a magneto-rheological fluid damper.</span></p></div></div></section>
+<section><h2><span data-fr="Prix et bourses">Awards and fellowships</span></h2>
+<div class="update"><time>2025</time><div><h3><span data-fr="Prix Naik et Rastogi pour l’excellence en recherche doctorale">Naik and Rastogi Award for Excellence in PhD Research</span></h3><p>IIT Bombay</p></div></div>
+<div class="update"><time>2019</time><div><h3>SERB Overseas Visiting Doctoral Fellowship</h3><p><span data-fr="Gouvernement indien · mobilité doctorale à Grenoble">Government of India · doctoral exchange in Grenoble</span></p></div></div>
+<div class="update"><time>2014</time><div><h3><span data-fr="Médaille d’or pour l’excellence académique">Gold medal for academic excellence</span></h3><p>NIT Trichy</p></div></div></section>
+<section><h2><span data-fr="Rencontres scientifiques">Scientific engagements</span></h2>
+<div class="update"><time>2026</time><div><h3>Matériaux 2026</h3><p>Grenoble, France</p></div></div>
+<div class="update"><time>2026</time><div><h3>Phase Field Modelling of Complex Systems (PFMCS)</h3><p>Palaiseau, France</p></div></div>
+<div class="update"><time>2021</time><div><h3>International Conference on Strength of Materials (ICSMA)</h3><p>Metz, France</p></div></div></section>
+<section><h2><span data-fr="Calcul scientifique">Scientific computing</span></h2>
+{% for item in site.data.cv.programming %}<p>{{ item.description }}</p>{% endfor %}</section>
+<section><h2><span data-fr="Enseignements">Teaching assistantships</span></h2>
+<span data-fr="Mécanismes de durcissement des solides cristallins · Travaux pratiques de calcul · Simulation et optimisation · Analyse et interprétation des données.">Strengthening mechanisms in crystalline solids · Computation lab · Simulation and optimisation · Data analysis and interpretation.</span><p><span data-fr="Cours en ligne NPTEL sur les modèles de champ de phase et sur la collecte, l’analyse et l’interprétation des données en science des matériaux.">NPTEL online courses on phase-field modelling and materials data collection, analysis and interpretation.</span></p></section>
+<section><h2><span data-fr="Langues">Languages</span></h2>
+<span data-fr="Malayalam (langue maternelle), anglais (maîtrise professionnelle complète), hindi (usage professionnel), tamoul (usage professionnel limité), marathi et français (notions).">Malayalam (native), English (full professional proficiency), Hindi (professional working proficiency), Tamil (limited working proficiency), Marathi and French (elementary).</span></section>
+<section id="resume"><h2><span data-fr="Demander un CV">Request a résumé</span></h2><p><span data-fr="Choisissez la langue du CV que vous souhaitez recevoir. Votre demande m’est transmise par courriel via FormSubmit.">Choose the language of the résumé you would like me to send. Your request is emailed to me via FormSubmit.</span></p>
+<form action="https://formsubmit.co/arjun.varma.r@gmail.com" method="post">
+<input type="hidden" name="_subject" value="Portfolio · Résumé request / Demande de CV">
+<label><span data-fr="Votre adresse e-mail">Your email</span><input type="email" name="email" autocomplete="email" required></label>
+<label><span data-fr="Langue du CV">Résumé language</span><select name="Résumé language" required><option value="" data-fr="Choisir une langue">Select a language</option><option value="English">English</option><option value="French">Français</option></select></label>
+<button type="submit"><span data-fr="Envoyer la demande">Send request</span></button></form></section></div>
+<style>
+.vita section{margin-block:3rem}.vita h2{font-size:clamp(1.65rem,4vw,2.5rem);margin-bottom:1.2rem}.vita h3{font-size:1.25rem}.vita .update{grid-template-columns:minmax(8.5rem,22%) 1fr}.vita .update p:last-child{margin:0}.vita form{display:flex;flex-wrap:wrap;align-items:end;gap:1rem}.vita label{display:grid;gap:.3rem}.vita input,.vita select{background:var(--panel);color:var(--ink);border:1px solid var(--line);border-radius:.4rem;padding:.55rem}.vita button{background:var(--accent);color:var(--bg)}@media(max-width:550px){.vita .update{grid-template-columns:1fr;gap:.3rem}}
+</style>

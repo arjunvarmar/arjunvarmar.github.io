@@ -2,13 +2,11 @@
   description: 'Postdoctoral fellow' 
 
 - title: 'Research group' 
-  description: 'Feugmo Research Group' 
+  description: 'Microstructure and Stresses Group' 
 
 - title: 'Department'
-  description: 'Chemistry' 
+  description: 'Institute Jean Lamour, Nancy' 
 
 - title: 'Institution'
-  description: 'University of Waterloo, ON, CA' 
+  description: 'Université de Lorraine' 
 
-- title: 'Email'
-  description: 'avramasi-at-uwaterloo-dot-ca' 
