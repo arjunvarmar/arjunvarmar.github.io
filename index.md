@@ -1,45 +1,8 @@
 ---
 layout: home
-title: "Home"
+title: Arjun Varma R. · Computational materials scientist
 ---
-
-Hello, and welcome to my homepage! 
-
-I am a mechanical engineer turned computational materials scientist with experience in 
-modelling phase transformations and deformation induced microstructure evolution. 
-I am currently part of the [Microstructure and Stresses group](https://ijl.univ-lorraine.fr/en/research-groups/microstructures-and-stresses-group) at Institut Jean Lamour, Nancy (France) as a CNRS postdoctoral researcher with [Prof. Benoit Appolaire](https://scholar.google.com/citations?user=bPaKOooAAAAJ&hl=fr) and [Prof. Maeva Cottura](https://www.inc.cnrs.fr/fr/personne/maeva-cottura). 
-Here, I am trying to use the "sharp" phase field model for simulating the nuances of 
-discontinuous precipitation.   
-
-Prior to this, I did a postdoc with [Prof. Conrard Feugmo](https://uwaterloo.ca/chemistry/profile/cgtetsas) at the [Feugmo research group](https://uwaterloo.ca/feugmo-research-group/) in the 
-department of Chemistry at University of Waterloo. Here, we tried to modify a 
-phase field crystal model by incorporating three-point correlation functions for complex 
-crystal structures in order to study defect interactions in complex concentrated alloys.
-
-Before coming to Canada, I completed my PhD from the department 
-of [Metallurgical Engineering and Materials Science](https://www.iitb.ac.in/mems/) 
-at Indian Institute of Technology Bombay, with [Prof. M P Gururajan](https://sites.google.com/site/gurusofficialhomepage/) 
-and [Prof. Prita Pant](https://www.iitb.ac.in/mems/en/prof-prita-pant). 
-My PhD thesis focused on the study of the effect of dislocations 
-on phase transformation phenomena using phase field simulations. 
-Essentially, we study the effect of elastic interaction 
-between dislocations and the solutes in a two-phase system leading 
-to interesting phase transformation phenomena. 
-
-We have also used the phase field dislocation dynamics (PFDD) code developed to look at 
-the equilibrium stacking fault widths in different face-centered 
-cubic alloy systems. The generalised stacking fault energy is incorporated from 
-atomistic or density functional theory calculations performed by our collaborators 
-at [Prof. Vaishali Shah](https://www.researchgate.net/profile/Vaishali-Shah-3)'s group in University of Pune. In addition, during the early years of my PhD, I was also part of an ab-initio study of the effect of electron-phonon interactions on the total energy and hence, the stability of group-IV semiconductor polymorphs, such as Si and C.
-
-As part of an Overseas visiting doctoral fellowship (SERB-OVDF 2019), I have also spent 
-six months at [GPM2-SIMaP](https://simap.grenoble-inp.fr/en/research/simap-directory-gpm2-group), 
-Universite Grenoble Alpes with [Prof. Marc Fivel's](https://simap.grenoble-inp.fr/fr/equipes/m-fivel-marc-1) research group. During this fellowship, I worked on an in-house 
-discrete dislocation dynamics simulation package called [NUMODIS](https://www.researchgate.net/project/3D-Discrete-Dislocation-Dynamics-Simulations), 
-trying to develop an algorithm to model slip transfer. This was followed by another effort in 
-collaboration with the same team to implement fast Fourier transform based elastic stress 
-computations in NUMODIS (the Discrete-Continuous Method). 
-
-At this website, you will find details about my projects, 
-links to my publications, blog entries (in English and Malayalam (with translations)) and a brief CV. 
-Thanks for visiting and hope you enjoy your time here!
+<section class="hero"><canvas id="spinodal" width="192" height="96" aria-hidden="true"></canvas><div class="hero-inner"><div class="intro"><p class="kicker"><span data-fr="Science numérique des matériaux">Computational materials scientist</span></p><h1><span data-fr="Modéliser la vie d’une">Modelling the life of a</span> <em>microstructure.</em></h1><p><span data-fr="J’étudie comment les défauts influencent l’évolution des alliages, de la ségrégation des solutés le long des dislocations à la précipitation aux joints de grains mobiles.">I study how defects shape the way alloys evolve, from solute segregation along a dislocation to precipitation at moving grain boundaries.</span></p><a class="pill" href="/projects"><span data-fr="Explorer les projets">Explore projects</span> ↗</a> <a class="outline" href="/cv">CV</a></div>
+<div class="feature"><p class="kicker"><span data-fr="Projet à la une">Featured project</span></p><h2><span data-fr="Quand la diffusion suit une dislocation">When diffusion follows a dislocation</span></h2><div class="pair"><figure><a href="/assets/img/dislocation-phase-separation/segregation.png"><img loading="lazy" src="/assets/img/dislocation-phase-separation/segregation.png" alt="Without pipe diffusion" data-alt-fr="Sans diffusion accélérée"></a><figcaption><span data-fr="Sans diffusion accélérée">Without pipe diffusion</span></figcaption></figure><figure><a href="/assets/img/dislocation-phase-separation/dislocation-spinodal.gif"><img loading="lazy" src="/assets/img/dislocation-phase-separation/dislocation-spinodal.gif" alt="With pipe diffusion" data-alt-fr="Avec diffusion accélérée"></a><figcaption><span data-fr="Avec diffusion accélérée">With pipe diffusion</span></figcaption></figure></div><p><span data-fr="Le transport accéléré des solutés le long de la ligne permet à une instabilité spinodale locale de se développer.">Faster solute transport along the line allows a local spinodal instability to grow.</span></p><a href="/projects#dislocation-assisted-phase-separation-and-coarsening"><span data-fr="Lire l’étude">Read the study</span> →</a></div></div></section>
+<section class="band" id="developments"><p class="kicker"><span data-fr="Galerie de recherche">Research gallery</span></p><h2><span data-fr="Au cœur du modèle de champ de phase « sharp »">Inside the sharp phase-field model</span></h2><div class="strip"><figure><a href="/assets/img/sharp/phi_profiles.png"><img loading="lazy" src="/assets/img/sharp/phi_profiles.png" alt="Translation across a grid cell" data-alt-fr="Translation sur une maille"></a><figcaption><span data-fr="Translation sur une maille">Translation across a grid cell</span></figcaption></figure><figure><a href="/assets/img/sharp/double_wells.png"><img loading="lazy" src="/assets/img/sharp/double_wells.png" alt="Interface-width-dependent energy wells" data-alt-fr="Puits d’énergie selon l’épaisseur de l’interface"></a><figcaption><span data-fr="Puits d’énergie selon l’épaisseur de l’interface">Interface-width-dependent energy wells</span></figcaption></figure><figure><a href="/assets/img/sharp/grain_size_scaled.gif"><img loading="lazy" src="/assets/img/sharp/grain_size_scaled.gif" alt="Precipitate growth and grain migration" data-alt-fr="Croissance des précipités et migration des grains"></a><figcaption><span data-fr="Croissance des précipités et migration des grains">Precipitate growth and grain migration</span></figcaption></figure></div><a href="/projects#sharp-phase-field-models-for-microstructure-evolution"><span data-fr="Explorer le modèle">Explore the model</span> →</a></section>
+<section class="band" id="news"><p class="kicker"><span data-fr="Actualités professionnelles">Professional news</span></p><h2><span data-fr="Dernières avancées">Recent developments</span></h2><div class="update"><time>2026.07</time><a href="/projects#sharp-phase-field-models-for-microstructure-evolution"><span data-fr="Travaux sur l’ancrage numérique et la translation des interfaces">Research update on grid pinning and interface translation</span> ↗</a></div><div class="update"><time>2025</time><a href="https://doi.org/10.1039/D5FD00102A"><span data-fr="Article dans Faraday Discussions sur les alliages à haute entropie en milieu fluoré fondu">Faraday Discussions paper on high-entropy alloys in molten fluoride salts</span> ↗</a></div></section>

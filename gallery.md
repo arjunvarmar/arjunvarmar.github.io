@@ -1,10 +1,5 @@
 ---
 layout: gallery
-title: "Gallery"
+title: Photography
 ---
-
-### **Gallery**
-
-<div class="embed-responsive">
-	<iframe class="embed-responsive-item" src="https://docs.google.com/presentation/d/e/2PACX-1vS9Df7AZI9Lsf8EAdtTKGiEEMgmrGFTEmpY7-a7gk-GH-sApRcuIYGANDPJADL-3LwwQEUVOBzVBQqj/embed?start=true&loop=true&delayms=3000" allowfullscreen mozallowfullscreen webkitallowfullscreen></iframe>
-</div>
+<p class="kicker"><span data-fr="Galerie personnelle">Personal gallery</span></p><h1><span data-fr="Photographie">Photography</span></h1><div class="photos"><figure><a href="/assets/img/gallery/Prabalgad_trek.jpg"><img loading="lazy" src="/assets/img/photos/Prabalgad_trek.webp" alt="Prabalgad trek" data-alt-fr="Randonnée à Prabalgad"></a><figcaption><span data-fr="Randonnée à Prabalgad">Prabalgad trek</span></figcaption></figure><figure><a href="/assets/img/gallery/iitb_sunset.jpg"><img loading="lazy" src="/assets/img/photos/iitb_sunset.webp" alt="Sunset at IIT Bombay" data-alt-fr="Coucher de soleil à IIT Bombay"></a><figcaption><span data-fr="Coucher de soleil à IIT Bombay">Sunset at IIT Bombay</span></figcaption></figure><figure><a href="/assets/img/gallery/gulmohar_bloom.jpg"><img loading="lazy" src="/assets/img/photos/gulmohar_bloom.webp" alt="Gulmohar in bloom" data-alt-fr="Flamboyant en fleurs"></a><figcaption><span data-fr="Flamboyant en fleurs">Gulmohar in bloom</span></figcaption></figure><figure><a href="/assets/img/gallery/iitb_tree.jpg"><img loading="lazy" src="/assets/img/photos/iitb_tree.webp" alt="Trees at IIT Bombay" data-alt-fr="Arbres à IIT Bombay"></a><figcaption><span data-fr="Arbres à IIT Bombay">Trees at IIT Bombay</span></figcaption></figure></div>

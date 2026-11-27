@@ -1,26 +1,4 @@
 ---
 layout: default
 ---
-
-<div class="justified text">
-  {{content}}
-</div>
-<div class="row g-5 mb-5">
-<div class="col-md-12">
-  <h3 class="fw-bold border-bottom pb-3 mb-5">Blog</h3>
-<ul>
-  {% for post in site.posts %}
-    <li>
-	    <h3><a href="{{ site.github.url }}{{ post.url }}">{{ post.title }}</a></h3>
-      <div class="justified text">
-      {{ post.excerpt }}
-      </div>
-    </li>
-  {% endfor %}
-</ul>
-
-<style>
-.justified-text {
-  text-align: justify;
-}
-</style>
+<p class="kicker"><span data-fr="Blog personnel">Personal blog</span></p><h1><span data-fr="Notes de lecture">Reading notes</span></h1>{% for post in site.posts %}<div class="update"><time>{{ post.date | date: "%Y.%m" }}</time><a href="{{ post.url | relative_url }}">{{ post.title }}</a></div>{% endfor %}

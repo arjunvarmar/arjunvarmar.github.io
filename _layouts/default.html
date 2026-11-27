@@ -1,11 +1,5 @@
-<!DOCTYPE html>
-<html lang="{{ site.lang | default: "en-US" }}">
-  {% include head.html %}
-  <body>
-    <div class="col-lg-8 mx-auto p-3 py-md-5">
-      {% include header.html %}
-      {{ content }}
-      {% include footer.html %}
-    </div>
-  </body>
-</html>
+<!doctype html><html lang="en">{% include head.html %}
+<body><header class="mast"><a class="brand" href="/">Arjun Varma R<span>.</span></a><nav><a href="/projects"><span data-fr="Projets">Projects</span></a> <a href="/#news"><span data-fr="Actualités">News</span></a> <a href="/publications"><span data-fr="Publications">Publications</span></a> <a href="/blog"><span data-fr="Blog">Blog</span></a> <a href="/gallery"><span data-fr="Photographie">Photography</span></a> <a href="/cv"><span data-fr="CV">CV</span></a></nav><div class="switches"><button id="language" type="button">Français</button><button id="theme" type="button" aria-label="Dark mode" aria-pressed="false">◐</button></div></header>
+<main class="{% if page.layout == 'home' %}landing{% else %}article{% endif %}">{{ content }}</main>
+<footer class="end"><a class="brand" href="/">Arjun Varma R.</a><div><a href="https://github.com/arjunvarmar">GitHub</a> · <a href="https://in.linkedin.com/in/arjun-varma-r-a5037888">LinkedIn</a></div></footer>
+</body></html>
