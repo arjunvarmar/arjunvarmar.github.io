@@ -21,3 +21,9 @@ index2:
 
 - {name: 'Ab-initio simulations of Ni and Ni0.5Cu0.5 generalized stacking fault energies', journal: '<b> AIP Conference Proceedings </b>', authors: 'Abhishek Kumbhar, Ankosh D Deshmukh, <b> Arjun Varma R</b>, M P Gururajan and Vaishali Shah',url: 'https://pubs.aip.org/aip/acp/article-abstract/2995/1/020093/2933386/Ab-initio-simulations-of-Ni-and-Ni0-5Cu0-5',year: '2024'}
 
+index3:
+
+- {conferencename: 'Keynote Talk: Matèriaux', location: 'Grenoble, France', year: '2026'}
+- {conferencename: 'Phase field modelling of complex systems', location: 'Palaiseau, France', year: '2026'}
+- {conferencename: 'International Conference on Computer Simulation of Radiation Effects in Solids', location: 'Kingston, Canada', year: '2024'}
+- {conferencename: 'International Conference on Strength of Materials', location: 'Metz, France', year: '2022'}

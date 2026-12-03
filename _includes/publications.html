@@ -10,9 +10,13 @@
       {% for item in site.data.publications.index %}
       <p>{{ item.year}} - {{ item.authors}}, {{ item.journal }}, <a  href="{{ item.url }}">{{ item.name }}</a>. </p>
       {% endfor %}
-      <p><b>Conference</b><p>
+      <p><b>Conference papers</b><p>
       {% for item in site.data.publications.index2 %}
       <p>{{ item.year}} - {{ item.authors}}, {{ item.journal }}, <a  href="{{ item.url }}">{{ item.name }}</a>. </p>
+      {% endfor %}
+      <p><b>Conference presentations</b><p>
+      {% for item in site.data.publications.index3 %}
+      <p>{{ item.year}} - {{ item.conferencename}}, {{ item.location }}  </p>
       {% endfor %}
     {% endif %}
   </div>
