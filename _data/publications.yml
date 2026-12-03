@@ -24,6 +24,6 @@ index2:
 index3:
 
 - {conferencename: 'Keynote Talk: Matèriaux', location: 'Grenoble, France', year: '2026'}
-- {conferencename: 'Phase field modelling of complex systems', location: 'Palaiseau, France', year: '2026'}
-- {conferencename: 'International Conference on Computer Simulation of Radiation Effects in Solids', location: 'Kingston, Canada', year: '2024'}
-- {conferencename: 'International Conference on Strength of Materials', location: 'Metz, France', year: '2022'}
+- {conferencename: 'Talk: Phase field modelling of complex systems', location: 'Palaiseau, France', year: '2026'}
+- {conferencename: 'Poster: International Conference on Computer Simulation of Radiation Effects in Solids', location: 'Kingston, Canada', year: '2024'}
+- {conferencename: 'Talk: International Conference on Strength of Materials', location: 'Metz, France', year: '2022'}
