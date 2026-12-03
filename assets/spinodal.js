@@ -48,7 +48,7 @@ if (canvas) {
       ticks+=6;
       draw();
     }
-    if (!reduced.matches || ticks<120) setTimeout(evolve,60);
+    if (!reduced.matches || ticks<120) setTimeout(evolve, reduced.matches ? 60 : 50);
   }
   // Start from an evolved field so the domains are legible on first paint.
   fetch('/assets/spinodal-seed.bin').then(response => {
